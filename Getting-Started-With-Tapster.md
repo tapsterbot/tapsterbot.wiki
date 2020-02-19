@@ -210,7 +210,7 @@ ______________________
 
 ### Step 2: Call some test functions
 
-Tapster comes with a wide array of functions that can be used to test itself. You can tell it to move to specific points using the `go` command (ex: go([0, 0, -140])); you can tell it to draw a square with any sidelength (ex: draw.drawSquare(40)); you can tell it to draw an image from an .svg file (ex: svg.drawSVG("C:/Projects/Tapsterbot/software/src/example/tutorial.svg"); or you can try some of the other methods found in bot.js, draw.js, and SVGReader.js.
+Tapster comes with a wide array of functions that can be used to test itself. You can tell it to move to specific points using the `go` command (ex: go(0, 0, -140) ); you can tell it to draw a square with any sidelength (ex: draw.drawSquare(40)); you can tell it to draw an image from an .svg file (ex: svg.drawSVG("C:/Projects/Tapsterbot/software/src/example/tutorial.svg"); or you can try some of the other methods found in bot.js, draw.js, and SVGReader.js.
 
 Keep in mind that if you call any functions from the latter two files you have to call them using an instantiated object of that file (ex: draw.drawCircle for draw.js and svg.hello for SVGReader.js).
 
